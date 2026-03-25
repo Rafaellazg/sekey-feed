@@ -1,0 +1,135 @@
+
+<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
+  <channel>
+    <title><![CDATA[ Sekey ]]></title>
+    <link>http://sekeyoficial.com.br/</link>
+    <description><![CDATA[ Produtos Sekey para bem-estar, emagrecimento e estilo de vida saudável ]]></description>
+
+    <!-- KIT 1 -->
+    <item>
+      <title><![CDATA[ Kit Sekey Day Berry + Sekey Night Chocolate Belga ]]></title>
+      <link>http://sekeyoficial.com.br/</link>
+      <description><![CDATA[ Combinação ideal para reduzir inchaço durante o dia e melhorar o sono à noite, auxiliando no emagrecimento e bem-estar. ]]></description>
+      <g:id>KIT001</g:id>
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:image_link>https://sekeyoficial.com.br/cdn/shop/files/Artboard_43_57c9230e-109b-4243-ae2a-2a2b32520c0a.jpg</g:image_link>
+      <g:brand>Sekey</g:brand>
+      <g:mpn>KIT001</g:mpn>
+      <g:product_type><![CDATA[ Suplementos ]]></g:product_type>
+    </item>
+
+    <!-- KIT 2 -->
+    <item>
+      <title><![CDATA[ Kit Sekey Day Melancia Ice + Sekey Night Maracujá com Hortelã ]]></title>
+      <link>http://sekeyoficial.com.br/</link>
+      <description><![CDATA[ Auxilia na redução de inchaço, controle da ansiedade e melhora da qualidade do sono com sabores refrescantes. ]]></description>
+      <g:id>KIT002</g:id>
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:image_link>https://sekeyoficial.com.br/cdn/shop/files/Artboard_44.jpg</g:image_link>
+      <g:brand>Sekey</g:brand>
+      <g:mpn>KIT002</g:mpn>
+      <g:product_type><![CDATA[ Suplementos ]]></g:product_type>
+    </item>
+
+    <!-- NIGHT CHOCOLATE -->
+    <item>
+      <title><![CDATA[ Sekey Night Chocolate Belga ]]></title>
+      <link>http://sekeyoficial.com.br/</link>
+      <description><![CDATA[ Fórmula noturna que promove relaxamento, melhora o sono e ajuda no controle da ansiedade. ]]></description>
+      <g:id>NIGHT001</g:id>
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:image_link>https://sekeyoficial.com.br/cdn/shop/files/Artboard_18_e076ad95-df06-45d6-8966-fe69ee3a5ae5.jpg</g:image_link>
+      <g:brand>Sekey</g:brand>
+      <g:mpn>NIGHT001</g:mpn>
+      <g:product_type><![CDATA[ Suplementos ]]></g:product_type>
+    </item>
+
+    <!-- DAY BERRY -->
+    <item>
+      <title><![CDATA[ Sekey Day Berry ]]></title>
+      <link>http://sekeyoficial.com.br/</link>
+      <description><![CDATA[ Suplemento para reduzir inchaço, aumentar disposição e auxiliar no emagrecimento. ]]></description>
+      <g:id>DAY001</g:id>
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:image_link>https://sekeyoficial.com.br/cdn/shop/files/Artboard_17_98dfb8a3-37f3-42db-8ecc-ef78588140aa.jpg</g:image_link>
+      <g:brand>Sekey</g:brand>
+      <g:mpn>DAY001</g:mpn>
+      <g:product_type><![CDATA[ Suplementos ]]></g:product_type>
+    </item>
+
+    <!-- DAY MELANCIA -->
+    <item>
+      <title><![CDATA[ Sekey Day Melancia Ice ]]></title>
+      <link>http://sekeyoficial.com.br/</link>
+      <description><![CDATA[ Ajuda na retenção de líquidos, promove leveza e mais energia no dia a dia. ]]></description>
+      <g:id>DAY002</g:id>
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:image_link>https://sekeyoficial.com.br/cdn/shop/files/Artboard_15_c36ce6d4-567e-41c1-ac3b-a37c48ba4de9.jpg</g:image_link>
+      <g:brand>Sekey</g:brand>
+      <g:mpn>DAY002</g:mpn>
+      <g:product_type><![CDATA[ Suplementos ]]></g:product_type>
+    </item>
+
+    <!-- NIGHT MARACUJÁ -->
+    <item>
+      <title><![CDATA[ Sekey Night Maracujá com Hortelã ]]></title>
+      <link>http://sekeyoficial.com.br/</link>
+      <description><![CDATA[ Auxilia no relaxamento, melhora o sono e contribui para controle da ansiedade. ]]></description>
+      <g:id>NIGHT002</g:id>
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:image_link>https://sekeyoficial.com.br/cdn/shop/files/Artboard_16_f4b14fbd-4b03-440a-b44e-c1b2d2c98242.jpg</g:image_link>
+      <g:brand>Sekey</g:brand>
+      <g:mpn>NIGHT002</g:mpn>
+      <g:product_type><![CDATA[ Suplementos ]]></g:product_type>
+    </item>
+
+    <!-- CREALOO -->
+    <item>
+      <title><![CDATA[ Crealoo ]]></title>
+      <link>http://sekeyoficial.com.br/</link>
+      <description><![CDATA[ Suplemento para melhorar desempenho, força e disposição nos treinos. ]]></description>
+      <g:id>CREA001</g:id>
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:image_link>https://sekeyoficial.com.br/cdn/shop/files/ChatGPT_Image_19_de_fev._de_2026_15_28_43.png</g:image_link>
+      <g:brand>Sekey</g:brand>
+      <g:mpn>CREA001</g:mpn>
+      <g:product_type><![CDATA[ Suplementos ]]></g:product_type>
+    </item>
+
+    <!-- CAMISETA -->
+    <item>
+      <title><![CDATA[ Camiseta Sekey ]]></title>
+      <link>http://sekeyoficial.com.br/</link>
+      <description><![CDATA[ Camiseta confortável e estilosa para o dia a dia ou treinos. ]]></description>
+      <g:id>LOOK001</g:id>
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:image_link>https://sekeyoficial.com.br/cdn/shop/files/Artboard_1_10e8b8b2-e173-4035-ba44-be7885225951.jpg?v=1770044600</g:image_link>
+      <g:brand>Sekey</g:brand>
+      <g:mpn>LOOK001</g:mpn>
+      <g:product_type><![CDATA[ Vestuário ]]></g:product_type>
+    </item>
+
+    <!-- VISEIRA -->
+    <item>
+      <title><![CDATA[ Viseira Sekey ]]></title>
+      <link>http://sekeyoficial.com.br/</link>
+      <description><![CDATA[ Viseira leve e moderna, ideal para treinos e dias de sol. ]]></description>
+      <g:id>LOOK002</g:id>
+      <g:condition>new</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:image_link>https://sekeyoficial.com.br/cdn/shop/files/Artboard_7.jpg?v=1770064020</g:image_link>
+      <g:brand>Sekey</g:brand>
+      <g:mpn>LOOK002</g:mpn>
+      <g:product_type><![CDATA[ Acessórios ]]></g:product_type>
+    </item>
+
+  </channel>
+</rss>
